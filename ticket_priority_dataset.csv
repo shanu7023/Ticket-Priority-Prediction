@@ -1,0 +1,101 @@
+description,issue_type,time,priority
+intermittent login issue,infra,10,medium
+slow performance,application,11,medium
+production issue urgent,application,9,high
+server down,infra,12,high
+feature request,infra,18,low
+payment gateway failure,network,16,high
+password reset,application,24,low
+intermittent login issue,network,22,medium
+email delay,access,13,medium
+payment gateway failure,infra,15,high
+ui alignment issue,network,18,low
+feature request,application,18,low
+general inquiry,infra,21,low
+minor bug in app,network,10,medium
+api failure critical,access,13,high
+production issue urgent,infra,12,high
+password reset,infra,23,low
+email delay,application,22,medium
+slow performance,network,19,medium
+payment gateway failure,application,10,high
+documentation update,access,23,low
+system outage,infra,8,high
+feature request,access,19,low
+slow performance,network,15,medium
+documentation update,access,20,low
+feature request,application,25,low
+api failure critical,infra,8,high
+service degradation,access,15,medium
+system outage,access,13,high
+api failure critical,infra,15,high
+password reset,infra,17,low
+system outage,access,13,high
+system outage,infra,8,high
+documentation update,network,24,low
+email delay,network,22,medium
+intermittent login issue,access,17,medium
+minor bug in app,network,12,medium
+server down,access,15,high
+system outage,access,14,high
+system outage,network,14,high
+api latency,access,12,medium
+api failure critical,application,10,high
+password reset,network,21,low
+api latency,network,20,medium
+service degradation,network,16,medium
+minor bug in app,network,17,medium
+database crashed,application,17,high
+cosmetic bug,access,15,low
+cosmetic bug,application,18,low
+general inquiry,infra,22,low
+system outage,application,11,high
+minor bug in app,network,18,medium
+email delay,network,22,medium
+payment gateway failure,access,15,high
+ui alignment issue,application,17,low
+feature request,application,23,low
+general inquiry,access,23,low
+slow performance,infra,10,medium
+feature request,access,20,low
+ui alignment issue,network,25,low
+general inquiry,network,23,low
+cosmetic bug,infra,16,low
+documentation update,access,24,low
+documentation update,application,15,low
+ui alignment issue,infra,15,low
+email delay,network,16,medium
+service degradation,network,12,medium
+password reset,infra,18,low
+database crashed,application,11,high
+cosmetic bug,access,15,low
+general inquiry,application,21,low
+feature request,access,25,low
+api failure critical,application,12,high
+ui alignment issue,access,21,low
+ui alignment issue,infra,16,low
+feature request,access,16,low
+server down,network,11,high
+intermittent login issue,access,14,medium
+password reset,application,20,low
+ui alignment issue,network,18,low
+ui alignment issue,access,20,low
+email delay,access,17,medium
+ui alignment issue,network,17,low
+minor bug in app,infra,15,medium
+payment gateway failure,network,14,high
+api failure critical,network,18,high
+payment gateway failure,application,15,high
+feature request,infra,19,low
+minor bug in app,network,21,medium
+documentation update,application,20,low
+cosmetic bug,access,20,low
+cosmetic bug,network,22,low
+payment gateway failure,access,11,high
+ui alignment issue,access,25,low
+cosmetic bug,network,21,low
+general inquiry,infra,18,low
+minor bug in app,network,19,medium
+intermittent login issue,access,10,medium
+intermittent login issue,infra,15,medium
+password reset,infra,20,low
